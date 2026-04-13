@@ -1,0 +1,19 @@
+# 圖片資料庫（太大，用 Google Drive 同步）
+skins_db/
+
+# 產出的圖片
+output/
+
+# 進度記錄（本機用）
+整理進度.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
